@@ -86,6 +86,14 @@ Two rules fall out of this:
    conflicts by creating a "conflicted copy" file rather than merging. You file
    the inbox properly later from the machine with the repo.
 
+In practice the inbox is rarely used. On the machine that holds the repo,
+every session can reach it, whether that is an agent in a terminal or a
+browser chat with a filesystem connector. The inbox is for sessions that
+cannot: an AI app on your phone, a browser chat on a day the filesystem
+connector is not running, or a tool that reads your cloud drive but has no
+way onto your machine. Those sessions can still read the whole library. They
+just have one place to write.
+
 The template's `CATALOG.md` and shelf template open with a guard note saying
 this, and `inbox.md` says it is the one safe place to write. Both matter: a
 session that reads three prohibitions and no permitted path concludes it
@@ -120,6 +128,13 @@ Takes about an afternoon.
 
 5. **Capture your first entry.** Next time something takes more than twenty
    minutes of fighting, say "add this to the stacks" at the end of the session.
+   The AI that just watched the struggle writes the entry, records the dead
+   ends it tried, adds the catalog line, and commits. You read it and correct
+   it. The only thing you supply is the signal.
+
+6. **Drain the inbox occasionally.** From a session with the repo, say "check
+   the stacks inbox" and any notes left by phone or cloud-only sessions get
+   filed as real entries.
 
 ## Three rules that keep it useful
 
@@ -146,7 +161,8 @@ library. See the example entry for the principle behind this.
 Things deliberately left alone until a library is big enough to show which
 fix matters: the catalog carries no tags, so cross-domain discovery requires
 opening entries; there is no confidence field separating an entry from reading
-and an entry from real work; catalog maintenance is by hand.
+and an entry from real work; nothing rebuilds the catalog from the entries, so
+a missed catalog line stays missed until someone notices.
 
 ## License
 
